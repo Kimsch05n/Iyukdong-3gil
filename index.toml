@@ -2197,6 +2197,11 @@ file = "resourcepacks/Fluid & Foolish.zip"
 hash = "55900c4775bdd19b5e594ae812bfdcdefb2baf849077d14788d98137ba2eb67e"
 
 [[files]]
+file = "resourcepacks/Resource_Arts.zip.pw.toml"
+hash = "9d40c136f1ea8539305996e4eeb786f4000c28a190477312f8e8f4b7a011f76e"
+metafile = true
+
+[[files]]
 file = "resourcepacks/custom_npcs_pack.zip"
 hash = "be3726118c47d2505353aad45ffd2994588abdabbdaab96cb0dcb9b0e819fc28"
 

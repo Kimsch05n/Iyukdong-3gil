@@ -1,0 +1,8 @@
+name = "Resource_Arts"
+filename = "Resource_Arts.zip"
+side = "client"
+
+[download]
+url = "https://github.com/Kimsch05n/Iyukdong-3gil/releases/download/v1.0.0/Resource_Arts.zip"
+hash-format = "sha512"
+hash = "8f932674241c5a2e13db40ffe5e016a7632a83de8b8de7f988028713969b5852c62c54724af316c1fc08e553d37eed4e028ba1b9523da481e687968f3cb565ce"
