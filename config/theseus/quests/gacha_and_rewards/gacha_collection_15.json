@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "blockpops:claw_machine_block"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "수집의 길",
+    "subtitle": "피규어 / 인형 수집",
+    "description": [
+      "피규어와 인형 총 수집률 15% 달성"
+    ],
+    "groups": {
+      "이육동 가챠": {
+        "position": [
+          0,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "collect": {
+      "type": "theseus:advancement",
+      "title": "총 수집률 15% 달성",
+      "icon": {
+        "type": "theseus:item",
+        "item": "blockpops:gacha_machine_block"
+      },
+      "advancements": [
+        "theseus_bridges:gacha/percent_15"
+      ]
+    }
+  },
+  "rewards": {
+    "coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "exchange_blue_ticket"
+  ]
+}

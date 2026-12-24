@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betternether:nether_mycelium"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "네더 버섯 숲",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 깊은 네더 바이옴 '네더 버섯 숲(Nether Mushroom Forest)' 탐험하기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "네더 버섯 숲 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betternether:nether_mycelium"
+      },
+      "biomes": "betternether:nether_mushroom_forest"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "nether_biomes_2"
+  ]
+}

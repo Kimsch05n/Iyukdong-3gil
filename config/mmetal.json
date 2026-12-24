@@ -1,0 +1,33 @@
+{
+  "enabled": false,
+  "qualityPreset": "NONE",
+  "dynamicMinScale": 0.5,
+  "dynamicMaxScale": 1.0,
+  "dynamicTargetFps": 0,
+  "renderScale": 1.0,
+  "upscaler": "METALFX",
+  "fsrSharpness": 0.9,
+  "upscaleMode": "SPATIAL",
+  "effects": {
+    "enabled": false,
+    "rayTracing": true,
+    "sunShadows": true,
+    "ambientOcclusion": true,
+    "sunStrength": 0.55,
+    "aoStrength": 0.45,
+    "marchSteps": 12,
+    "rayLength": 6.0,
+    "sunFromWorldTime": true,
+    "sunElevationDeg": 55.0,
+    "sunAzimuthDeg": 135.0,
+    "reflections": false,
+    "reflectionStrength": 0.35,
+    "globalIllumination": false,
+    "giStrength": 0.35,
+    "denoise": true,
+    "hardwareRtShadows": false,
+    "rtShadowRadius": 24,
+    "motionBlur": true,
+    "motionBlurStrength": 0.6
+  }
+}

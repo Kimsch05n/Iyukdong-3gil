@@ -1,0 +1,4396 @@
+[
+  {
+    "version": 2
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_axe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_forged_plate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_hammer_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_hoe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_hoe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_pickaxe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_pickaxe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_shovel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_shovel_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_spear_tip"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_sword"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_sword_blade"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_sword_handle"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:aeternium_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:crystalite_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:crystalite_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:crystalite_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:crystalite_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:diamond_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_bone_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:elytra_armored"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:elytra_crystalite"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:golden_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:iron_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_axe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_forged_plate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_hammer_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_hoe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_hoe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_pickaxe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_pickaxe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_shovel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_shovel_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_spear_tip"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_sword"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_sword_blade"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_sword_handle"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:terminite_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_axe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_forged_plate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_hammer_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_hoe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_hoe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_pickaxe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_pickaxe_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_shovel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_shovel_head"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_spear_tip"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_sword"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_sword_blade"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_sword_handle"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:thallasium_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_axe_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_diamond_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_hoe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_hoe_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_ingot"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_ore"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_pickaxe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_pickaxe_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_shears"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_shovel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_shovel_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_spear_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_sword"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_sword_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_hoe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_pickaxe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_shovel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_sword"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:flaming_ruby_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_lapis_ore"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_redstone_ore"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_boots"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_chestplate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_helmet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_hoe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_leggings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_ore"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_pickaxe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_shovel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_sword"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:handle_attachment_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:leather_handle_attachment_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:netherite_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:plate_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tool_assembly_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:bowl_upgrade_smithing_template"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:ruby_rapid_crossbow"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:ruby_heavy_crossbow"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:ruby_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "paladins:ruby_claymore"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "paladins:ruby_great_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "paladins:ruby_holy_staff"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "paladins:ruby_kite_shield"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "paladins:ruby_mace"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "rogues:ruby_dagger"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "rogues:ruby_double_axe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "rogues:ruby_glaive"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "rogues:ruby_sickle"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "wizards:staff_ruby_fire"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_slab"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_ruby_stairs"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_tree_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_tree_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_tree_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_tree_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_tree_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:dragon_tree_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:end_lotus_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:end_lotus_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:end_lotus_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:end_lotus_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:end_lotus_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:end_lotus_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:helix_tree_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:helix_tree_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:helix_tree_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:helix_tree_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:helix_tree_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:helix_tree_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:jellyshroom_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:jellyshroom_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:jellyshroom_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:jellyshroom_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:jellyshroom_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:jellyshroom_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lacugrove_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lacugrove_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lacugrove_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lacugrove_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lacugrove_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lacugrove_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lucernia_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lucernia_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lucernia_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lucernia_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lucernia_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:lucernia_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:mossy_glowshroom_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:mossy_glowshroom_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:mossy_glowshroom_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:mossy_glowshroom_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:mossy_glowshroom_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:mossy_glowshroom_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:pythadendron_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:pythadendron_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:pythadendron_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:pythadendron_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:pythadendron_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:pythadendron_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tenanea_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tenanea_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tenanea_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tenanea_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tenanea_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:tenanea_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:umbrella_tree_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:umbrella_tree_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:umbrella_tree_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:umbrella_tree_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:umbrella_tree_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betterend:umbrella_tree_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:anchor_tree_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:anchor_tree_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:anchor_tree_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:anchor_tree_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:anchor_tree_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:anchor_tree_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:crimson_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:crimson_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:crimson_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:crimson_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:crimson_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_dark_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_dark_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_dark_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_dark_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_dark_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:gloomwood_dark_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:mushroom_fir_trimmed_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_mushroom_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_mushroom_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_mushroom_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_mushroom_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_mushroom_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_mushroom_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_reed_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_reed_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_reed_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_reed_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_reed_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_reed_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_sakura_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_sakura_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_sakura_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_sakura_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_sakura_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:nether_sakura_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:rubeus_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:rubeus_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:rubeus_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:rubeus_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:rubeus_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:rubeus_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:stalagnate_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:stalagnate_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:stalagnate_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:stalagnate_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:stalagnate_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:stalagnate_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:warped_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:warped_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:warped_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:warped_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:warped_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:wart_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:wart_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:wart_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:wart_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:wart_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:wart_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:willow_barrel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:willow_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:willow_chest"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:willow_chiseled_bookshelf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:willow_composter"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:willow_crafting_table"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:bar_stool_cincinnasite"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:bone_cincinnasite_door"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:chair_cincinnasite"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_anvil"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_bars"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_brick_plate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_bricks"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_bricks_pillar"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_button"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_carved"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_chain"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_excavator"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_excavator_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_fire_bowl"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_fire_bowl_soul"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_forge"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_forged"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_frame"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_hammer"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_hammer_diamond"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_lantern"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_lantern_small"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_pedestal"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_pillar"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_plate"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_pot"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_slab"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_stairs"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_tile_large"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_tile_small"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:cincinnasite_wall"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:roof_tile_cincinnasite"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:roof_tile_cincinnasite_slab"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:roof_tile_cincinnasite_stairs"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "betternether:taburet_cincinnasite"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "runes:lightning_stone"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "runes:soul_stone"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:flint_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:iron_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:golden_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:diamond_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:netherite_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:aether_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "archers:aeternium_spear"
+      },
+      "type": "item_stack"
+    }
+  },
+  "theseus_bridges:scroll_archer",
+  "theseus_bridges:scroll_paladin",
+  "theseus_bridges:scroll_priest",
+  "theseus_bridges:scroll_rogue",
+  "theseus_bridges:scroll_warrior",
+  "theseus_bridges:scroll_arcane",
+  "theseus_bridges:scroll_fire",
+  "theseus_bridges:scroll_frost",
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:blue_ticket"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_adventuretime"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_alienstage"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_black"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_blue"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_brown"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_cyan"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_deltarune"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_dispatch"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_doom"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_dragonballz"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_fnaf"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_gray"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_green"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_jojos"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_jujutsukaisen"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_light_blue"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_light_gray"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_lime"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_magenta"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_monsterhigh"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_onepiece"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_orange"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_original"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_pink"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_purple"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_red"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_sonic"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_starwars"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_strangerthings"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_supermario"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_theamazingdigitalcircus"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_ultrakill"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_winx"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:box_block_yellow"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:claw_machine_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:creator_box"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:creator_box_world"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:creator_grass_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:favorite_color_box"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:figure_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:figure_preview"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:gacha_machine_block"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:gold_ticket"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_aki"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_angel"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_beam"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_blood_fiend"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_blue_knight"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_blue_pikmin"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_bomb_girl"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_bubblegum_princess"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_cake"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_chainsaw_man"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_denji"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_finn"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_fionna"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_geto"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_gojo"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_gojo_unmasked"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_gon"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_gon_san"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_green_knight"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_grey_knight"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_himeno"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_hisoka"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_hisoka_4"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_ice_king"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_ice_king_no_beard"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_itadori"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_jake"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_kenjaku"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_killua"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_kirara"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_kishibe"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_kobeni"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_kurapika"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_kurapika_kurta"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_leorio"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_mad_dog"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_maki"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_makima"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_marceline"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_megumi"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_nobara"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_orange_knight"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_panda"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_pink_knight"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_power"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_red_knight"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_red_pikmin"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_reze"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_simon"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_sukuna"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_todo"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_toge"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_white_pikmin"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_yellow_pikmin"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_yoru"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "blockpops:plush_yuta"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:allay_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:bogged_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:boss_spawner"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:bullet"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:cat_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:cave_spider_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:chicken_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:creeper_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:custom_data_test"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:default_spawner"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:doppler_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:drowned_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:easy_model_entities_npc_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:easy_npc_preset"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:easy_npc_preset_empty"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:enderman_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:evoker_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:fairy_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:fox_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:ghast_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:group_spawner"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:horse_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:humanoid_slim_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:humanoid_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:husk_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:illusioner_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:iron_golem_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:move_easy_npc"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:npc_coin"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:npc_key"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:npc_red_token"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:orc_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:orc_warrior_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:pig_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:piglin_brute_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:piglin_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:pillager_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:single_spawner"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:skeleton_bogged_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:skeleton_horse_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:skeleton_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:slime_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:spider_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:stray_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:vex_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:villager_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:vindicator_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:wandering_trader_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:witch_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:wither_skeleton_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:wolf_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:world_spawner"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:zombie_horse_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:zombie_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:zombie_villager_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc:zombified_piglin_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc_config_ui:easy_npc_wand"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "easy_npc_config_ui:preset_browser"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "ribbits:ribbit_fisherman_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "ribbits:ribbit_gardener_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "ribbits:ribbit_merchant_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "ribbits:ribbit_nitwit_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  },
+  {
+    "hide_mode": "WILDCARD",
+    "ingredient": {
+      "ingredient": {
+        "id": "ribbits:ribbit_sorcerer_spawn_egg"
+      },
+      "type": "item_stack"
+    }
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:buried_treasure_map"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "탐험을 위해",
+    "subtitle": "준비",
+    "description": [
+      "푸른 빛에 둘러쌓여 퀘스트 완료",
+      "일상 탭의 \u0027푸른 빛에 둘러쌓여\u0027를 완료했다면 체크 버튼을 눌러 탐험을 시작하세요."
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "check": {
+      "type": "theseus:check",
+      "title": "탐험 시작 확인",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:buried_treasure_map"
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    },
+    "unbreaking_book": {
+      "type": "theseus:item",
+      "title": "내구도 3 인챈트 북",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:unbreaking": 3
+          }
+        }
+      }
+    }
+  },
+  "dependencies": [
+    "surrounded_by_blue"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "paladins:paladin_armor_chest"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "마도 II",
+    "subtitle": "재료 수급",
+    "description": [
+      "기사 / 사제 방어구 한 세트 제작"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          162,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "armor": {
+      "type": "theseus:composite",
+      "title": "기사 또는 사제 방어구 1세트 완성",
+      "icon": {
+        "type": "theseus:item",
+        "item": "paladins:paladin_armor_chest"
+      },
+      "amount": 1,
+      "tasks": {
+        "paladin_set": {
+          "type": "theseus:advancement",
+          "title": "기사 방어구 1세트",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:paladin_armor_chest"
+          },
+          "advancements": [
+            "rpg_armor_sets:paladins/any_paladin_set"
+          ]
+        },
+        "priest_set": {
+          "type": "theseus:advancement",
+          "title": "사제 방어구 1세트",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:priest_robe_chest"
+          },
+          "advancements": [
+            "rpg_armor_sets:paladins/any_priest_set"
+          ]
+        }
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 2
+      }
+    }
+  },
+  "dependencies": [
+    "paladin_1"
+  ]
+}

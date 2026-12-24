@@ -1,0 +1,81 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:iron_pickaxe"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "바위보다 단단하게",
+    "subtitle": "제작",
+    "description": [
+      "철 검, 철 도끼, 철 곡괭이, 철 괭이 만들기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "sword": {
+      "type": "theseus:item",
+      "title": "철 검",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:iron_sword"
+      },
+      "item": "minecraft:iron_sword",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "axe": {
+      "type": "theseus:item",
+      "title": "철 도끼",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:iron_axe"
+      },
+      "item": "minecraft:iron_axe",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "pickaxe": {
+      "type": "theseus:item",
+      "title": "철 곡괭이",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:iron_pickaxe"
+      },
+      "item": "minecraft:iron_pickaxe",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "hoe": {
+      "type": "theseus:item",
+      "title": "철 괭이",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:iron_hoe"
+      },
+      "item": "minecraft:iron_hoe",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 3
+      }
+    }
+  },
+  "dependencies": [
+    "craft_table"
+  ]
+}

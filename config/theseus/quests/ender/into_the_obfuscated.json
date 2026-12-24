@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:ender_eye"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "§kEnd01§r된 §k00§r으로",
+    "subtitle": "이동",
+    "description": [
+      "엔더 월드 입장"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "enter_end": {
+      "type": "theseus:changed_dimension",
+      "title": "엔드 차원 이동",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:ender_eye"
+      },
+      "from": "minecraft:overworld",
+      "to": "minecraft:the_end"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  }
+}

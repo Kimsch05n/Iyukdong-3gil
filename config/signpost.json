@@ -1,0 +1,95 @@
+{
+  "common": {
+    "worldGen": {
+      "isVillageGenerationEnabled": false,
+      "villagesOnlyTargetVillages": true,
+      "maxSignpostsPerVillage": 0,
+      "allowedVillageWaystones": [
+        "simple_0",
+        "simple_1",
+        "simple_2",
+        "detailed_0",
+        "detailed_1"
+      ],
+      "debugMode": false,
+      "naming": {
+        "villageNamePrefixes": [
+          "ak",
+          "dev",
+          "dol ",
+          "ed",
+          "il",
+          "og",
+          "por",
+          "rov",
+          "tek ",
+          "tar",
+          "tol ",
+          "ves",
+          ""
+        ],
+        "villageNameInfixes": [
+          "do ",
+          "en",
+          "go",
+          "na",
+          "nah ",
+          "ker",
+          "ol",
+          "ora",
+          "ra",
+          "rem",
+          "ro"
+        ],
+        "villageNamePostfixes": [
+          "ar",
+          "blo",
+          "bo",
+          "bro",
+          "do",
+          "dra",
+          "er",
+          "ker",
+          "lia",
+          "tek"
+        ]
+      }
+    }
+  },
+  "client": {
+    "enableConfirmationScreen": true
+  },
+  "server": {
+    "teleport": {
+      "enableTeleport": true,
+      "maximumDistance": -1,
+      "enforceDiscovery": true,
+      "enableAcrossDimensions": true,
+      "allowVehicle": true,
+      "allowLead": true,
+      "cost": {
+        "costItem": "",
+        "constantPayment": 1,
+        "distancePerPayment": -1
+      }
+    },
+    "allowedWaystones": [
+      "simple_0",
+      "simple_1",
+      "simple_2",
+      "detailed_0",
+      "detailed_1",
+      "aer",
+      "dwarf",
+      "ygnar"
+    ],
+    "permissions": {
+      "editLockedWaystoneCommandPermissionLevel": 3,
+      "editLockedSignCommandPermissionLevel": 3,
+      "teleportPermissionLevel": 2,
+      "discoverPermissionLevel": 2,
+      "listPermissionLevel": 2,
+      "pickUnownedWaystonePermissionLevel": 0
+    }
+  }
+}

@@ -1,0 +1,13 @@
+name = "Iyukdong-3gil"
+author = "Kimsch05n"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "abc37447b3028f261ccd33f620f76286e0d663382708aab1fdaf0e65711ee0eb"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"

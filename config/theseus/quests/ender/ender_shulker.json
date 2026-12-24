@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:shulker_shell"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "공허의 상자",
+    "subtitle": "재료 수급",
+    "description": [
+      "엔드 도시에서 셜커 껍데기 15개 모으기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          135,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "shulker": {
+      "type": "theseus:item",
+      "title": "셜커 껍데기 15개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:shulker_shell"
+      },
+      "item": "minecraft:shulker_shell",
+      "amount": 15,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "gold_coin": {
+      "type": "theseus:item",
+      "title": "금 동전",
+      "item": {
+        "id": "coinsje:gold_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "ender_pearls"
+  ]
+}

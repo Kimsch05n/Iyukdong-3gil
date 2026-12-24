@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betternether:bone_block"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "뼈 암초 지대",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 깊은 네더 바이옴 '뼈 암초(Bone Reef)' 탐험하기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          297,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "뼈 암초 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betternether:bone_block"
+      },
+      "biomes": "betternether:bone_reef"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 2
+      }
+    }
+  },
+  "dependencies": [
+    "nether_biomes_3"
+  ]
+}

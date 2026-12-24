@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betterend:chorus_nylium"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "후렴 숲",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 짙은 엔더 바이옴 '후렴 숲(Chorus Forest)' 탐험하기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          135,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "후렴 숲 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterend:chorus_nylium"
+      },
+      "biomes": "betterend:chorus_forest"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "end_biomes_1"
+  ]
+}

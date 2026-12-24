@@ -1,0 +1,13 @@
+name = "Easy Model Entities"
+filename = "easy_model_entities-fabric-26.3-2.7.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ngLoLP1P/versions/HaqiMa3f/easy_model_entities-fabric-26.3-2.7.0.jar"
+hash-format = "sha512"
+hash = "ca965e3af961b4d2a3934854433768eb83496343688c514a28295f73c190250951c0acaebcd0fe68a6330d2ce8b6f4d87722e95d416c276ccfa4206d2a569c23"
+
+[update]
+[update.modrinth]
+mod-id = "ngLoLP1P"
+version = "HaqiMa3f"

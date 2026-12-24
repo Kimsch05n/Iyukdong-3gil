@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "wizards:staff_arcane"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "마법 III",
+    "subtitle": "전투 숙련",
+    "description": [
+      "마법사 스킬 5회 사용"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          243,
+          108
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "skill": {
+      "type": "theseus:advancement",
+      "title": "마법사 스킬 5회 시전",
+      "icon": {
+        "type": "theseus:item",
+        "item": "wizards:staff_fire"
+      },
+      "advancements": [
+        "theseus_bridges:skills/wizard_5"
+      ]
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "magic_2"
+  ]
+}

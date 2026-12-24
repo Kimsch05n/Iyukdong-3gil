@@ -1,0 +1,279 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "paladins:acolyte_wand"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "마법 I",
+    "subtitle": "제작 및 구매",
+    "description": [
+      "마법사 무기 \u0026 룬 제작 또는 구매"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          81,
+          108
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "weapon": {
+      "type": "theseus:composite",
+      "title": "마법사 무기 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "wizards:staff_wizard"
+      },
+      "amount": 1,
+      "tasks": {
+        "wand_novice": {
+          "type": "theseus:item",
+          "title": "wand_novice",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_novice"
+          },
+          "item": "wizards:wand_novice",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wand_arcane": {
+          "type": "theseus:item",
+          "title": "wand_arcane",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_arcane"
+          },
+          "item": "wizards:wand_arcane",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wand_fire": {
+          "type": "theseus:item",
+          "title": "wand_fire",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_fire"
+          },
+          "item": "wizards:wand_fire",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wand_frost": {
+          "type": "theseus:item",
+          "title": "wand_frost",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_frost"
+          },
+          "item": "wizards:wand_frost",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wand_netherite_arcane": {
+          "type": "theseus:item",
+          "title": "wand_netherite_arcane",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_netherite_arcane"
+          },
+          "item": "wizards:wand_netherite_arcane",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wand_netherite_fire": {
+          "type": "theseus:item",
+          "title": "wand_netherite_fire",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_netherite_fire"
+          },
+          "item": "wizards:wand_netherite_fire",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wand_netherite_frost": {
+          "type": "theseus:item",
+          "title": "wand_netherite_frost",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:wand_netherite_frost"
+          },
+          "item": "wizards:wand_netherite_frost",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_wizard": {
+          "type": "theseus:item",
+          "title": "staff_wizard",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_wizard"
+          },
+          "item": "wizards:staff_wizard",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_arcane": {
+          "type": "theseus:item",
+          "title": "staff_arcane",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_arcane"
+          },
+          "item": "wizards:staff_arcane",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_fire": {
+          "type": "theseus:item",
+          "title": "staff_fire",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_fire"
+          },
+          "item": "wizards:staff_fire",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_frost": {
+          "type": "theseus:item",
+          "title": "staff_frost",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_frost"
+          },
+          "item": "wizards:staff_frost",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_crystal_arcane": {
+          "type": "theseus:item",
+          "title": "staff_crystal_arcane",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_crystal_arcane"
+          },
+          "item": "wizards:staff_crystal_arcane",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_smaragdant_frost": {
+          "type": "theseus:item",
+          "title": "staff_smaragdant_frost",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_smaragdant_frost"
+          },
+          "item": "wizards:staff_smaragdant_frost",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_netherite_arcane": {
+          "type": "theseus:item",
+          "title": "staff_netherite_arcane",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_netherite_arcane"
+          },
+          "item": "wizards:staff_netherite_arcane",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_netherite_fire": {
+          "type": "theseus:item",
+          "title": "staff_netherite_fire",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_netherite_fire"
+          },
+          "item": "wizards:staff_netherite_fire",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "staff_netherite_frost": {
+          "type": "theseus:item",
+          "title": "staff_netherite_frost",
+          "icon": {
+            "type": "theseus:item",
+            "item": "wizards:staff_netherite_frost"
+          },
+          "item": "wizards:staff_netherite_frost",
+          "amount": 1,
+          "collection": "automatic"
+        }
+      }
+    },
+    "rune": {
+      "type": "theseus:composite",
+      "title": "룬 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "runes:arcane_stone"
+      },
+      "amount": 1,
+      "tasks": {
+        "arcane_stone": {
+          "type": "theseus:item",
+          "title": "arcane_stone",
+          "icon": {
+            "type": "theseus:item",
+            "item": "runes:arcane_stone"
+          },
+          "item": "runes:arcane_stone",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "fire_stone": {
+          "type": "theseus:item",
+          "title": "fire_stone",
+          "icon": {
+            "type": "theseus:item",
+            "item": "runes:fire_stone"
+          },
+          "item": "runes:fire_stone",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "frost_stone": {
+          "type": "theseus:item",
+          "title": "frost_stone",
+          "icon": {
+            "type": "theseus:item",
+            "item": "runes:frost_stone"
+          },
+          "item": "runes:frost_stone",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "healing_stone": {
+          "type": "theseus:item",
+          "title": "healing_stone",
+          "icon": {
+            "type": "theseus:item",
+            "item": "runes:healing_stone"
+          },
+          "item": "runes:healing_stone",
+          "amount": 1,
+          "collection": "automatic"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "for_adventure"
+  ]
+}

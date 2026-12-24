@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betterend:filalux_lantern"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "등불 숲",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 짙은 엔더 바이옴 '등불 숲(Lantern Woods)' 탐험하기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          297,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "등불 숲 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterend:filalux_lantern"
+      },
+      "biomes": "betterend:lantern_woods"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 2
+      }
+    }
+  },
+  "dependencies": [
+    "end_biomes_3"
+  ]
+}

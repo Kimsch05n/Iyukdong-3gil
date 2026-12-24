@@ -1,0 +1,169 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "archers:composite_longbow"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "궁술 I",
+    "subtitle": "제작 및 구매",
+    "description": [
+      "궁수 무기 제작 또는 구매"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          81,
+          -108
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "weapon": {
+      "type": "theseus:composite",
+      "title": "궁수 무기 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "archers:composite_longbow"
+      },
+      "amount": 1,
+      "tasks": {
+        "composite_longbow": {
+          "type": "theseus:item",
+          "title": "composite_longbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:composite_longbow"
+          },
+          "item": "archers:composite_longbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "mechanic_shortbow": {
+          "type": "theseus:item",
+          "title": "mechanic_shortbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:mechanic_shortbow"
+          },
+          "item": "archers:mechanic_shortbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "royal_longbow": {
+          "type": "theseus:item",
+          "title": "royal_longbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:royal_longbow"
+          },
+          "item": "archers:royal_longbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "rapid_crossbow": {
+          "type": "theseus:item",
+          "title": "rapid_crossbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:rapid_crossbow"
+          },
+          "item": "archers:rapid_crossbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "heavy_crossbow": {
+          "type": "theseus:item",
+          "title": "heavy_crossbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:heavy_crossbow"
+          },
+          "item": "archers:heavy_crossbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "crystal_shortbow": {
+          "type": "theseus:item",
+          "title": "crystal_shortbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:crystal_shortbow"
+          },
+          "item": "archers:crystal_shortbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "crystal_longbow": {
+          "type": "theseus:item",
+          "title": "crystal_longbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:crystal_longbow"
+          },
+          "item": "archers:crystal_longbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_shortbow": {
+          "type": "theseus:item",
+          "title": "netherite_shortbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:netherite_shortbow"
+          },
+          "item": "archers:netherite_shortbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_longbow": {
+          "type": "theseus:item",
+          "title": "netherite_longbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:netherite_longbow"
+          },
+          "item": "archers:netherite_longbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_rapid_crossbow": {
+          "type": "theseus:item",
+          "title": "netherite_rapid_crossbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:netherite_rapid_crossbow"
+          },
+          "item": "archers:netherite_rapid_crossbow",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_heavy_crossbow": {
+          "type": "theseus:item",
+          "title": "netherite_heavy_crossbow",
+          "icon": {
+            "type": "theseus:item",
+            "item": "archers:netherite_heavy_crossbow"
+          },
+          "item": "archers:netherite_heavy_crossbow",
+          "amount": 1,
+          "collection": "automatic"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "for_adventure"
+  ]
+}

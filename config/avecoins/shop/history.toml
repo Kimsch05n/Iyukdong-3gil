@@ -1,0 +1,14 @@
+# AVECOINS
+# Currency, tickets, crafting and shop configuration.
+
+# CONFIGURATION VERSION
+# Managed by AVECOINS; do not change manually.
+config-version = 3
+
+# TRANSACTION REVISION
+# Managed by AVECOINS; do not change manually.
+revision = 2
+
+# TRANSACTION HISTORY
+# Managed by AVECOINS; keeps the latest 200 approved or rejected transactions.
+history = []

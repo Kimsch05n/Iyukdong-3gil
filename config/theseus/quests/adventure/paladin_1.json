@@ -1,0 +1,312 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "paladins:iron_mace"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "마도 I",
+    "subtitle": "제작 및 구매",
+    "description": [
+      "기사 / 사제 무기 제작 또는 구매"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          81,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "weapon": {
+      "type": "theseus:composite",
+      "title": "기사 / 사제 무기 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "paladins:iron_claymore"
+      },
+      "amount": 1,
+      "tasks": {
+        "stone_claymore": {
+          "type": "theseus:item",
+          "title": "stone_claymore",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:stone_claymore"
+          },
+          "item": "paladins:stone_claymore",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_claymore": {
+          "type": "theseus:item",
+          "title": "iron_claymore",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:iron_claymore"
+          },
+          "item": "paladins:iron_claymore",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_claymore": {
+          "type": "theseus:item",
+          "title": "golden_claymore",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:golden_claymore"
+          },
+          "item": "paladins:golden_claymore",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_claymore": {
+          "type": "theseus:item",
+          "title": "diamond_claymore",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:diamond_claymore"
+          },
+          "item": "paladins:diamond_claymore",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_claymore": {
+          "type": "theseus:item",
+          "title": "netherite_claymore",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:netherite_claymore"
+          },
+          "item": "paladins:netherite_claymore",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_claymore": {
+          "type": "theseus:item",
+          "title": "aeternium_claymore",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:aeternium_claymore"
+          },
+          "item": "paladins:aeternium_claymore",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "wooden_great_hammer": {
+          "type": "theseus:item",
+          "title": "wooden_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:wooden_great_hammer"
+          },
+          "item": "paladins:wooden_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "stone_great_hammer": {
+          "type": "theseus:item",
+          "title": "stone_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:stone_great_hammer"
+          },
+          "item": "paladins:stone_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_great_hammer": {
+          "type": "theseus:item",
+          "title": "iron_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:iron_great_hammer"
+          },
+          "item": "paladins:iron_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_great_hammer": {
+          "type": "theseus:item",
+          "title": "golden_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:golden_great_hammer"
+          },
+          "item": "paladins:golden_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_great_hammer": {
+          "type": "theseus:item",
+          "title": "diamond_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:diamond_great_hammer"
+          },
+          "item": "paladins:diamond_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_great_hammer": {
+          "type": "theseus:item",
+          "title": "netherite_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:netherite_great_hammer"
+          },
+          "item": "paladins:netherite_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_great_hammer": {
+          "type": "theseus:item",
+          "title": "aeternium_great_hammer",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:aeternium_great_hammer"
+          },
+          "item": "paladins:aeternium_great_hammer",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_mace": {
+          "type": "theseus:item",
+          "title": "iron_mace",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:iron_mace"
+          },
+          "item": "paladins:iron_mace",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_mace": {
+          "type": "theseus:item",
+          "title": "golden_mace",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:golden_mace"
+          },
+          "item": "paladins:golden_mace",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_mace": {
+          "type": "theseus:item",
+          "title": "diamond_mace",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:diamond_mace"
+          },
+          "item": "paladins:diamond_mace",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_mace": {
+          "type": "theseus:item",
+          "title": "netherite_mace",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:netherite_mace"
+          },
+          "item": "paladins:netherite_mace",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_mace": {
+          "type": "theseus:item",
+          "title": "aeternium_mace",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:aeternium_mace"
+          },
+          "item": "paladins:aeternium_mace",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "acolyte_wand": {
+          "type": "theseus:item",
+          "title": "acolyte_wand",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:acolyte_wand"
+          },
+          "item": "paladins:acolyte_wand",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "holy_wand": {
+          "type": "theseus:item",
+          "title": "holy_wand",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:holy_wand"
+          },
+          "item": "paladins:holy_wand",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_holy_wand": {
+          "type": "theseus:item",
+          "title": "diamond_holy_wand",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:diamond_holy_wand"
+          },
+          "item": "paladins:diamond_holy_wand",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_holy_wand": {
+          "type": "theseus:item",
+          "title": "netherite_holy_wand",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:netherite_holy_wand"
+          },
+          "item": "paladins:netherite_holy_wand",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "holy_staff": {
+          "type": "theseus:item",
+          "title": "holy_staff",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:holy_staff"
+          },
+          "item": "paladins:holy_staff",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_holy_staff": {
+          "type": "theseus:item",
+          "title": "diamond_holy_staff",
+          "icon": {
+            "type": "theseus:item",
+            "item": "paladins:diamond_holy_staff"
+          },
+          "item": "paladins:diamond_holy_staff",
+          "amount": 1,
+          "collection": "automatic"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "for_adventure"
+  ]
+}

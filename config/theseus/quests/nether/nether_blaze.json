@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:blaze_rod"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "뜨거운 전리품",
+    "subtitle": "재료 수급",
+    "description": [
+      "네더 요새에서 블레이즈 막대 6개 모으기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          135,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "blaze": {
+      "type": "theseus:item",
+      "title": "블레이즈 막대 6개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:blaze_rod"
+      },
+      "item": "minecraft:blaze_rod",
+      "amount": 6,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 3
+      }
+    }
+  },
+  "dependencies": [
+    "nether_quartz"
+  ]
+}

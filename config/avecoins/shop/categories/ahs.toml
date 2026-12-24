@@ -1,0 +1,21 @@
+# AVECOINS
+# Currency, tickets, crafting and shop configuration.
+
+# CONFIGURATION VERSION
+# Managed by AVECOINS; do not change manually.
+config-version = 3
+
+# SHOP PRODUCTS
+# Prices use a single currency ID. Stock -1 means unlimited. Selling is opt-in.
+# Omit discount-price for no discount; omit selling-price to follow the active buying price.
+# Item-data preserves exact item components; edit it only with the in-game panel.
+products = []
+
+# SHOP CATEGORY
+# The stable ID must match the filename. Display names can change independently.
+[category]
+id = "ahs"
+name = "궁수 물품"
+description = "궁수 장비 및 주문서"
+icon-item = "archers:composite_longbow"
+sort-order = 10

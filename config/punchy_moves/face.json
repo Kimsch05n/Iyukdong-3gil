@@ -1,0 +1,10 @@
+{
+  "faces": true,
+  "on_other_players": true,
+  "brows": true,
+  "blinking": false,
+  "glances": false,
+  "hat_layers": {
+    "minecraft_easy_npc_client_texture_humanoid_slim_f710d788-3e82-3e3a-b6ca-628ab8dac68a": false
+  }
+}

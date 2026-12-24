@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betterend:pink_moss"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "꽃 피는 첨탑",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 짙은 엔더 바이옴 '꽃 피는 첨탑(Blossoming Spires)' 탐험하기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "꽃 피는 첨탑 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterend:pink_moss"
+      },
+      "biomes": "betterend:blossoming_spires"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "end_biomes_2"
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:wheat"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "자연의 산물",
+    "subtitle": "재료 수급",
+    "description": [
+      "씨앗 3종류 모으기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "any_3_seeds": {
+      "type": "theseus:composite",
+      "title": "씨앗 3종류",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:wheat_seeds"
+      },
+      "amount": 3,
+      "tasks": {
+        "wheat": {
+          "type": "theseus:item",
+          "title": "밀 씨앗",
+          "icon": {
+            "type": "theseus:item",
+            "item": "minecraft:wheat_seeds"
+          },
+          "item": "minecraft:wheat_seeds",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "beetroot": {
+          "type": "theseus:item",
+          "title": "비트 씨앗",
+          "icon": {
+            "type": "theseus:item",
+            "item": "minecraft:beetroot_seeds"
+          },
+          "item": "minecraft:beetroot_seeds",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "melon": {
+          "type": "theseus:item",
+          "title": "수박 씨앗",
+          "icon": {
+            "type": "theseus:item",
+            "item": "minecraft:melon_seeds"
+          },
+          "item": "minecraft:melon_seeds",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "pumpkin": {
+          "type": "theseus:item",
+          "title": "호박 씨앗",
+          "icon": {
+            "type": "theseus:item",
+            "item": "minecraft:pumpkin_seeds"
+          },
+          "item": "minecraft:pumpkin_seeds",
+          "amount": 1,
+          "collection": "automatic"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 2
+      }
+    }
+  },
+  "dependencies": [
+    "roots_saplings"
+  ]
+}

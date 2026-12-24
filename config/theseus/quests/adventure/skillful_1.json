@@ -1,0 +1,290 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "rogues:iron_dagger"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "노련함 I",
+    "subtitle": "제작 및 구매",
+    "description": [
+      "도적 / 전사 무기 제작 또는 구매"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          81,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "weapon": {
+      "type": "theseus:composite",
+      "title": "도적 / 전사 무기 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "rogues:iron_dagger"
+      },
+      "amount": 1,
+      "tasks": {
+        "flint_dagger": {
+          "type": "theseus:item",
+          "title": "flint_dagger",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:flint_dagger"
+          },
+          "item": "rogues:flint_dagger",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_dagger": {
+          "type": "theseus:item",
+          "title": "iron_dagger",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:iron_dagger"
+          },
+          "item": "rogues:iron_dagger",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_dagger": {
+          "type": "theseus:item",
+          "title": "golden_dagger",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:golden_dagger"
+          },
+          "item": "rogues:golden_dagger",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_dagger": {
+          "type": "theseus:item",
+          "title": "diamond_dagger",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:diamond_dagger"
+          },
+          "item": "rogues:diamond_dagger",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_dagger": {
+          "type": "theseus:item",
+          "title": "netherite_dagger",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:netherite_dagger"
+          },
+          "item": "rogues:netherite_dagger",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_dagger": {
+          "type": "theseus:item",
+          "title": "aeternium_dagger",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:aeternium_dagger"
+          },
+          "item": "rogues:aeternium_dagger",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_sickle": {
+          "type": "theseus:item",
+          "title": "iron_sickle",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:iron_sickle"
+          },
+          "item": "rogues:iron_sickle",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_sickle": {
+          "type": "theseus:item",
+          "title": "golden_sickle",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:golden_sickle"
+          },
+          "item": "rogues:golden_sickle",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_sickle": {
+          "type": "theseus:item",
+          "title": "diamond_sickle",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:diamond_sickle"
+          },
+          "item": "rogues:diamond_sickle",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_sickle": {
+          "type": "theseus:item",
+          "title": "netherite_sickle",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:netherite_sickle"
+          },
+          "item": "rogues:netherite_sickle",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_sickle": {
+          "type": "theseus:item",
+          "title": "aeternium_sickle",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:aeternium_sickle"
+          },
+          "item": "rogues:aeternium_sickle",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "stone_double_axe": {
+          "type": "theseus:item",
+          "title": "stone_double_axe",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:stone_double_axe"
+          },
+          "item": "rogues:stone_double_axe",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_double_axe": {
+          "type": "theseus:item",
+          "title": "iron_double_axe",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:iron_double_axe"
+          },
+          "item": "rogues:iron_double_axe",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_double_axe": {
+          "type": "theseus:item",
+          "title": "golden_double_axe",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:golden_double_axe"
+          },
+          "item": "rogues:golden_double_axe",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_double_axe": {
+          "type": "theseus:item",
+          "title": "diamond_double_axe",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:diamond_double_axe"
+          },
+          "item": "rogues:diamond_double_axe",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_double_axe": {
+          "type": "theseus:item",
+          "title": "netherite_double_axe",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:netherite_double_axe"
+          },
+          "item": "rogues:netherite_double_axe",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_double_axe": {
+          "type": "theseus:item",
+          "title": "aeternium_double_axe",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:aeternium_double_axe"
+          },
+          "item": "rogues:aeternium_double_axe",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "iron_glaive": {
+          "type": "theseus:item",
+          "title": "iron_glaive",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:iron_glaive"
+          },
+          "item": "rogues:iron_glaive",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "golden_glaive": {
+          "type": "theseus:item",
+          "title": "golden_glaive",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:golden_glaive"
+          },
+          "item": "rogues:golden_glaive",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "diamond_glaive": {
+          "type": "theseus:item",
+          "title": "diamond_glaive",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:diamond_glaive"
+          },
+          "item": "rogues:diamond_glaive",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "netherite_glaive": {
+          "type": "theseus:item",
+          "title": "netherite_glaive",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:netherite_glaive"
+          },
+          "item": "rogues:netherite_glaive",
+          "amount": 1,
+          "collection": "automatic"
+        },
+        "aeternium_glaive": {
+          "type": "theseus:item",
+          "title": "aeternium_glaive",
+          "icon": {
+            "type": "theseus:item",
+            "item": "rogues:aeternium_glaive"
+          },
+          "item": "rogues:aeternium_glaive",
+          "amount": 1,
+          "collection": "automatic"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "for_adventure"
+  ]
+}

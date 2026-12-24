@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:dragon_head"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "엔드의 지배자",
+    "subtitle": "토벌",
+    "description": [
+      "엔더 드래곤 처치하기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          54,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "dragon": {
+      "type": "theseus:advancement",
+      "title": "엔더 드래곤 처치",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:dragon_head"
+      },
+      "advancements": [
+        "theseus_bridges:ender/dragon_killed"
+      ]
+    }
+  },
+  "rewards": {
+    "diamond_coin": {
+      "type": "theseus:item",
+      "title": "다이아몬드 동전",
+      "item": {
+        "id": "coinsje:diamond_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "into_the_obfuscated"
+  ]
+}

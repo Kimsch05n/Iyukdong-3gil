@@ -1,0 +1,68 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:iron_hoe"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "풍요로움을 위해",
+    "subtitle": "농사 시작",
+    "description": [
+      "경작지 갈기 / 씨앗 심기",
+      "괭이로 흙을 갈아 경작지를 만들고, 경작지에 씨앗을 심어 보세요."
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          378,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "till": {
+      "type": "theseus:advancement",
+      "title": "경작지 갈기",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:iron_hoe"
+      },
+      "advancements": [
+        "theseus_bridges:daily/farm_till"
+      ]
+    },
+    "plant": {
+      "type": "theseus:advancement",
+      "title": "씨앗 심기",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:wheat_seeds"
+      },
+      "advancements": [
+        "theseus_bridges:daily/farm_plant"
+      ]
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    },
+    "stone": {
+      "type": "theseus:item",
+      "title": "돌 블록",
+      "item": {
+        "id": "minecraft:stone",
+        "count": 3
+      }
+    }
+  },
+  "dependencies": [
+    "natural_fertilizer"
+  ]
+}

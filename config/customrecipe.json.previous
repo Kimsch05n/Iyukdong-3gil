@@ -1,0 +1,79 @@
+{
+  "recipe_target_version": 2,
+  "saved_with_mod_version": "1.5.2+26.3",
+  "saved_with_minecraft_version": "26.3",
+  "global_library": {
+    "custom_recipes": [],
+    "disabled_builtin": [],
+    "known_by_default_builtin": [],
+    "disabled_recipes": [],
+    "disabled_recipe_variants": [],
+    "enabled_recipes": [],
+    "enabled_recipe_variants": [],
+    "hidden_quick_add_builtin": [],
+    "quick_add_recipes": [],
+    "shown_editor_tip": false,
+    "editor_tip_world_instance": ""
+  },
+  "custom_items": [],
+  "world_configs": {
+    "world-532172c6-04e8-37e2-bed6-ffb4d247a1d9": {
+      "custom_recipes": [],
+      "disabled_builtin": [],
+      "known_by_default_builtin": [],
+      "disabled_recipes": [],
+      "disabled_recipe_variants": [],
+      "enabled_recipes": [],
+      "enabled_recipe_variants": [],
+      "hidden_quick_add_builtin": [],
+      "quick_add_recipes": [],
+      "shown_editor_tip": false,
+      "editor_tip_world_instance": ""
+    },
+    "world-debd3329-3bc0-3a60-83fa-897f072e4b1c": {
+      "custom_recipes": [],
+      "disabled_builtin": [],
+      "known_by_default_builtin": [],
+      "disabled_recipes": [],
+      "disabled_recipe_variants": [],
+      "enabled_recipes": [],
+      "enabled_recipe_variants": [],
+      "hidden_quick_add_builtin": [],
+      "quick_add_recipes": [],
+      "shown_editor_tip": true,
+      "editor_tip_world_instance": "created-1795529982000"
+    },
+    "world-63269f6b-2845-38d6-9c6b-590bc8bb3253": {
+      "custom_recipes": [],
+      "disabled_builtin": [],
+      "known_by_default_builtin": [],
+      "disabled_recipes": [],
+      "disabled_recipe_variants": [],
+      "enabled_recipes": [],
+      "enabled_recipe_variants": [],
+      "hidden_quick_add_builtin": [],
+      "quick_add_recipes": [],
+      "shown_editor_tip": true,
+      "editor_tip_world_instance": "created-1795529982000"
+    }
+  },
+  "world_names": {
+    "world-532172c6-04e8-37e2-bed6-ffb4d247a1d9": "새로운 세계",
+    "world-debd3329-3bc0-3a60-83fa-897f072e4b1c": "새로운 세계",
+    "world-63269f6b-2845-38d6-9c6b-590bc8bb3253": "새로운 세계"
+  },
+  "editor_world_id": "",
+  "editor_world_name": "",
+  "automatic_gui_scale": true,
+  "default_editor_target_id": "global",
+  "default_editor_target_name": "Global Library",
+  "preload_recipes_on_startup": true,
+  "global_disabled_recipes": [],
+  "global_disabled_recipe_variants": [],
+  "disabled_builtin": [],
+  "known_by_default_builtin": [],
+  "disabled_recipes": [],
+  "disabled_recipe_variants": [],
+  "custom_recipes": [],
+  "shown_world_editor_tips": []
+}

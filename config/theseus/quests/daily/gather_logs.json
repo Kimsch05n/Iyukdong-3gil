@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:oak_log"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "원목 모으기",
+    "subtitle": "재료 수급",
+    "description": [
+      "참나무 원목 8개 모으기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          81,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "logs": {
+      "type": "theseus:item",
+      "title": "참나무 원목 8개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:oak_log"
+      },
+      "item": "minecraft:oak_log",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 2
+      }
+    },
+    "bread": {
+      "type": "theseus:item",
+      "title": "빵",
+      "item": {
+        "id": "minecraft:bread",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "welcome"
+  ]
+}

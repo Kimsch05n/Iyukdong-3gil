@@ -1,0 +1,61 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "blockpops:claw_machine_block"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "수집의 길",
+    "subtitle": "피규어 / 인형 수집",
+    "description": [
+      "피규어와 인형 총 수집률 100% 달성"
+    ],
+    "groups": {
+      "이육동 가챠": {
+        "position": [
+          216,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "collect": {
+      "type": "theseus:advancement",
+      "title": "총 수집률 100% 달성",
+      "icon": {
+        "type": "theseus:item",
+        "item": "blockpops:claw_machine_block"
+      },
+      "advancements": [
+        "theseus_bridges:gacha/percent_100"
+      ]
+    }
+  },
+  "rewards": {
+    "coin": {
+      "type": "theseus:item",
+      "title": "다이아몬드 동전",
+      "item": {
+        "id": "coinsje:diamond_coin",
+        "count": 10
+      }
+    },
+    "mending_book": {
+      "type": "theseus:item",
+      "title": "수선 마법이 부여된 책",
+      "item": {
+        "id": "minecraft:enchanted_book",
+        "count": 1,
+        "components": {
+          "minecraft:stored_enchantments": {
+            "minecraft:mending": 1
+          }
+        }
+      }
+    }
+  },
+  "dependencies": [
+    "gacha_collection_75"
+  ]
+}

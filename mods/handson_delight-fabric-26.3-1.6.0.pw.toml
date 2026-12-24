@@ -1,0 +1,13 @@
+name = "Hands-On Delight"
+filename = "handson_delight-fabric-26.3-1.6.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/akw8BJFr/versions/ZFlx7Skh/handson_delight-fabric-26.3-1.6.0.jar"
+hash-format = "sha512"
+hash = "af796489321c3bf3e90b628e032d564898d1b7afd9abdf2cd774cd13567171d80bfc71be0e0b5dd964f74ca306af42945333385fd6fe0fd18d50a4be24e43f01"
+
+[update]
+[update.modrinth]
+mod-id = "akw8BJFr"
+version = "ZFlx7Skh"

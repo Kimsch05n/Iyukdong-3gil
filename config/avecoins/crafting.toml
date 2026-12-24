@@ -1,0 +1,30 @@
+# AVECOINS
+# Currency, tickets, crafting and shop configuration.
+
+# CONFIGURATION VERSION
+# Managed by AVECOINS; do not change manually.
+config-version = 1
+
+# COIN CRAFTING
+# Master toggle for coin recipes. Changes apply on the next world or server start.
+coin-crafting-enabled = true
+
+# TICKET CRAFTING
+# Master toggle for ticket recipes. Changes apply on the next world or server start.
+ticket-crafting-enabled = true
+
+# COIN RECIPES
+# Individual recipe toggles; item identifiers must remain unchanged.
+[coins]
+"avecoins:coppercoin" = true
+"avecoins:ironcoin" = true
+"avecoins:goldcoin" = true
+"avecoins:diamondcoin" = true
+"avecoins:netheritecoin" = true
+
+# TICKET RECIPES
+# Individual recipe toggles; item identifiers must remain unchanged.
+[tickets]
+"avecoins:goldticket" = true
+"avecoins:diamondticket" = true
+"avecoins:netheriteticket" = true

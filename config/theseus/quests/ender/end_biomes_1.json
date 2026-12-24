@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betterend:mossy_glowshroom_cap"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "안개 낀 버섯 땅",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 짙은 엔더 바이옴 '안개 낀 버섯 땅(Foggy Mushroomland)' 탐험하기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          54,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "안개 낀 버섯 땅 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterend:mossy_glowshroom_cap"
+      },
+      "biomes": "betterend:foggy_mushroomland"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "into_the_obfuscated"
+  ]
+}

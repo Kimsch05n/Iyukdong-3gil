@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "theseus_bridges:scroll_arcane"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "마법 IV",
+    "subtitle": "재료 수급",
+    "description": [
+      "마법사 주문서 중 1개 구매"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          324,
+          108
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "scroll": {
+      "type": "theseus:advancement",
+      "title": "마법사 주문서 보유",
+      "icon": {
+        "type": "theseus:item",
+        "item": "theseus_bridges:scroll_arcane"
+      },
+      "advancements": [
+        "theseus_bridges:scrolls/wizard"
+      ]
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "magic_3"
+  ]
+}

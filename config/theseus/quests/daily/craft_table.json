@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:crafting_table"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "제작대를 제작",
+    "subtitle": "제작",
+    "description": [
+      "제작대 1개 만들기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          135,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "table": {
+      "type": "theseus:item",
+      "title": "제작대 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:crafting_table"
+      },
+      "item": "minecraft:crafting_table",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 1
+      }
+    },
+    "stone": {
+      "type": "theseus:item",
+      "title": "돌 블록",
+      "item": {
+        "id": "minecraft:stone",
+        "count": 3
+      }
+    }
+  },
+  "dependencies": [
+    "gather_logs"
+  ]
+}

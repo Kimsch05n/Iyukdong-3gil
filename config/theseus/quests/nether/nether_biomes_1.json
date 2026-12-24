@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:crimson_nylium"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "진홍빛 빛나는 숲",
+    "subtitle": "바이옴 탐험",
+    "description": [
+      "더 깊은 네더 바이옴 '진홍빛 빛나는 숲(Crimson Glowing Woods)' 탐험하기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          54,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "biome": {
+      "type": "theseus:biome",
+      "title": "진홍빛 빛나는 숲 방문",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:crimson_nylium"
+      },
+      "biomes": "betternether:crimson_glowing_woods"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "into_the_flames"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "이육동 탐험": {
+    "icon": "minecraft:map",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "이육동 일상": {
+    "icon": "minecraft:wooden_pickaxe",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "더 짙은 엔더": {
+    "icon": "minecraft:ender_eye",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "더 깊은 네더": {
+    "icon": "minecraft:netherite_scrap",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  },
+  "이육동 가챠": {
+    "icon": "blockpops:claw_machine_block",
+    "iconEnabled": true,
+    "background": "",
+    "backgroundOpacity": 100
+  }
+}

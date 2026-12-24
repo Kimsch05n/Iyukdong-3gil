@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:copper_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "구리 주괴 2개 획득",
+    "subtitle": "재료 수급",
+    "description": [
+      "구리 원석 2개 모으기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          189,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "raw_copper": {
+      "type": "theseus:item",
+      "title": "구리 원석 2개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:copper_ingot"
+      },
+      "item": "minecraft:raw_copper",
+      "amount": 2,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 2
+      }
+    }
+  },
+  "dependencies": [
+    "craft_table"
+  ]
+}

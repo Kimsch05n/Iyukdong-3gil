@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "rogues:diamond_dagger"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "노련함 III",
+    "subtitle": "전투 숙련",
+    "description": [
+      "도적 / 전사 스킬 5회 사용"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          243,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "skill": {
+      "type": "theseus:advancement",
+      "title": "도적 / 전사 스킬 5회 시전",
+      "icon": {
+        "type": "theseus:item",
+        "item": "rogues:diamond_double_axe"
+      },
+      "advancements": [
+        "theseus_bridges:skills/rogue_warrior_5"
+      ]
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "skillful_2"
+  ]
+}

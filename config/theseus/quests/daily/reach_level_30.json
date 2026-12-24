@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:experience_bottle"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "인내의 레벨 30 달성",
+    "subtitle": "성장",
+    "description": [
+      "플레이어 레벨 30 달성하기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          459,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "level_30": {
+      "type": "theseus:xp",
+      "title": "레벨 30 달성",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:experience_bottle"
+      },
+      "xpType": "level",
+      "amount": 30,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:gold_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "surrounded_by_blue"
+  ]
+}

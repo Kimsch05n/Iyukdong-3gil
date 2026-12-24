@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "archers:archer_armor_chest"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "궁술 II",
+    "subtitle": "재료 수급",
+    "description": [
+      "궁수 방어구 한 세트 제작"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          162,
+          -108
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "armor": {
+      "type": "theseus:advancement",
+      "title": "궁수 방어구 1세트 완성",
+      "icon": {
+        "type": "theseus:item",
+        "item": "archers:archer_armor_chest"
+      },
+      "advancements": [
+        "rpg_armor_sets:archers/any_set"
+      ]
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 2
+      }
+    }
+  },
+  "dependencies": [
+    "archery_1"
+  ]
+}

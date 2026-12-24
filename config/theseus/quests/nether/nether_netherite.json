@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:netherite_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "네더라이트",
+    "subtitle": "재료 수급",
+    "description": [
+      "네더라이트 주괴 1개 제작하기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          297,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "netherite": {
+      "type": "theseus:item",
+      "title": "네더라이트 주괴 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:netherite_ingot"
+      },
+      "item": "minecraft:netherite_ingot",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "gold_coin": {
+      "type": "theseus:item",
+      "title": "금 동전",
+      "item": {
+        "id": "coinsje:gold_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "nether_template"
+  ]
+}

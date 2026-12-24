@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:oak_door"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "이육동 3번지 접속을 환영합니다.",
+    "subtitle": "최초 접속",
+    "description": [
+      "입장 퀘스트",
+      "아래 체크 버튼을 눌러 퀘스트를 완료하세요."
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "check": {
+      "type": "theseus:check",
+      "title": "접속 확인",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:oak_door"
+      }
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  }
+}

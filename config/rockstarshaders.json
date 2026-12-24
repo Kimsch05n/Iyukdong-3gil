@@ -1,0 +1,37 @@
+{
+  "enabled": true,
+  "showFps": false,
+  "showPasses": false,
+  "showCoords": false,
+  "fpsExtended": false,
+  "overlayCorner": 0,
+  "zoomEnabled": true,
+  "dynamicLights": true,
+  "playerShadow": true,
+  "playerReflection": true,
+  "extendedDistance": true,
+  "extendedDistanceChunks": 48,
+  "extendedGenerateChunks": 48,
+  "settingsSeeThrough": false,
+  "settingsOpacity": 0.6,
+  "renderScale": 0.67,
+  "targetFps": 60,
+  "leafCulling": true,
+  "profile": "high",
+  "backendPromptDismissed": false,
+  "vulkanSwitchRequestedAt": 0,
+  "zoomKeyConflictResolved": false,
+  "configVersion": 2,
+  "tune": {
+    "waterOctaves": 5.0,
+    "waterDetailRungs": 2.0,
+    "gtaoSteps": 8.0,
+    "sssSteps": 16.0,
+    "ssrCoarseSteps": 24.0,
+    "vlMaxDist": 192.0,
+    "dofTaps": 12.0
+  },
+  "props": {
+    "rockstarshaders.ripple.n": "1024"
+  }
+}

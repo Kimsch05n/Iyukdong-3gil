@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "theseus_bridges:scroll_paladin"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "마도 IV",
+    "subtitle": "제작",
+    "description": [
+      "기사 / 사제 주문서 중 1개 구매"
+    ],
+    "groups": {
+      "이육동 탐험": {
+        "position": [
+          324,
+          54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "scroll": {
+      "type": "theseus:advancement",
+      "title": "기사 / 사제 주문서 보유",
+      "icon": {
+        "type": "theseus:item",
+        "item": "theseus_bridges:scroll_paladin"
+      },
+      "advancements": [
+        "theseus_bridges:scrolls/paladin_priest"
+      ]
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "paladin_3"
+  ]
+}

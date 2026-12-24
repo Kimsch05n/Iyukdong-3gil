@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "blockpops:gold_ticket"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "확정 뽑기 토큰 교환",
+    "subtitle": "반복 가능 · 다이아몬드 동전 10개",
+    "description": [
+      "다이아몬드 동전 10개를 제출하고 가챠 머신 확정 뽑기 토큰(Gold Ticket) 1개로 교환합니다.",
+      "미보유 피규어·인형을 확정으로 획득할 수 있습니다."
+    ],
+    "groups": {
+      "이육동 가챠": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "pay_diamond": {
+      "type": "theseus:item",
+      "title": "다이아몬드 동전 제출",
+      "icon": {
+        "type": "theseus:item",
+        "item": "coinsje:diamond_coin"
+      },
+      "item": "coinsje:diamond_coin",
+      "amount": 10,
+      "collection": "consume"
+    }
+  },
+  "rewards": {
+    "gold_ticket": {
+      "type": "theseus:item",
+      "title": "확정 뽑기 토큰",
+      "item": {
+        "id": "blockpops:gold_ticket",
+        "count": 1
+      }
+    }
+  },
+  "settings": {
+    "repeatable": true
+  },
+  "dependencies": [
+    "exchange_blue_ticket"
+  ]
+}

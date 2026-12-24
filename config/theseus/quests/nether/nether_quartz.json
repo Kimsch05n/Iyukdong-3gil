@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:quartz"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "네더의 광물",
+    "subtitle": "재료 수급",
+    "description": [
+      "네더 석영 45개 모으기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          54,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "quartz": {
+      "type": "theseus:item",
+      "title": "네더 석영 45개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:quartz"
+      },
+      "item": "minecraft:quartz",
+      "amount": 45,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "into_the_flames"
+  ]
+}

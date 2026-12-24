@@ -1,0 +1,31 @@
+# AVECOINS
+# Currency, tickets, crafting and shop configuration.
+
+# CONFIGURATION VERSION
+# Managed by AVECOINS; do not change manually.
+config-version = 5
+
+# MODULE TOGGLE
+# Enables the shop, wallet and selling box without deleting saved data.
+shop-enabled = true
+
+# PRODUCT LIMIT
+# Server-only setting: 1-8192 products across all categories. Default: 2048.
+# Reload from the admin panel; lowering below the existing catalogue is rejected.
+max-products = 2048
+
+# AUTOMATIC CONVERSION
+# Makes change from higher coin tiers during shop checkout. Does not affect crafting.
+automatic-coin-conversion = false
+
+# SHOP NAME
+# Name displayed in the shop header; up to 48 characters.
+shop-name = "AVESHOP"
+
+# SHOP COLOR
+# Six HEX digits with #; an empty string restores the original palette.
+shop-color = ""
+
+# CUSTOM COMMAND
+# Optional shop alias without /. Changes require a server restart.
+custom-shop-command = ""

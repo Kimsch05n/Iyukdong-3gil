@@ -1,0 +1,10 @@
+{
+  "create_version": "26.302.2",
+  "story": {
+    "lost_body_response": "respawn",
+    "dimension_reset_default": "respawn",
+    "relationship_popup_on_meeting": false,
+    "feeling_particles": true
+  },
+  "modify_version": "26.302.2"
+}

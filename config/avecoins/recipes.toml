@@ -1,0 +1,15 @@
+# AVECOINS
+# Currency, tickets, crafting and shop configuration.
+
+# CONFIGURATION VERSION
+# Managed by AVECOINS; do not change manually.
+config-version = 2
+
+# CUSTOM RECIPES
+# Each result has a count (1-64) and nine grid IDs in row order. Empty strings are empty slots.
+# Changes apply on the next world or server start.
+[custom-recipes]
+
+# DOWNGRADE RATIOS
+# Output coins per higher-tier coin, from 1 to 64. Default: 4. Also used by shop conversion.
+[downgrade-counts]

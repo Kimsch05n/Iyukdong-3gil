@@ -1,0 +1,98 @@
+type = fancymenu_layout
+
+layout-meta {
+  identifier = progress_screen
+  render_custom_elements_behind_vanilla = false
+  last_edited_time = 1797818730504
+  is_enabled = true
+  widget_identifier_revision = 2
+  randommode = false
+  randomgroup = 1
+  randomonlyfirsttime = false
+  layout_index = 0
+  [loading_requirement_container_meta:0f1a16f7-08ca-4707-abf2-92aac11626dd-1797818730504] = [groups:][instances:]
+}
+
+menu_background {
+  instance_identifier = 01f6bf54-2ae5-4bbb-9804-04cd8b47ad55-1797818730504
+  background_type = color_fancymenu
+  show_background = false
+  color = #FFC800FF
+}
+
+menu_background {
+  instance_identifier = d6d337c7-ef04-4bfc-93d1-6960158b1f2b-1797818730504
+  background_type = panorama
+  show_background = false
+}
+
+menu_background {
+  instance_identifier = e2fbc52b-5731-4d4c-92e0-6d80596fd4f6-1797818730504
+  background_type = image
+  show_background = true
+  image_path = [source:local]/config/fancymenu/assets/back02br.png
+  slide = false
+  repeat_texture = false
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.02
+  invert_parallax = false
+  restart_animated_on_menu_load = false
+}
+
+menu_background {
+  instance_identifier = 35618328-aed6-47f3-860f-db54772c3210-1797818730504
+  background_type = slideshow
+  show_background = false
+}
+
+menu_background {
+  instance_identifier = 775ec7e2-98b2-4cfe-8f55-a12433e65063-1797818730504
+  background_type = video
+  show_background = false
+  loop = false
+  volume = 1.0
+  sound_source = master
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.02
+  invert_parallax = false
+  play_in_editor = true
+}
+
+menu_background {
+  instance_identifier = b9c422e3-7781-4801-84c9-4722d164d441-1797818730504
+  background_type = video_rinku
+  show_background = false
+  loop = false
+  volume = 1.0
+  sound_source = master
+  parallax = false
+  parallax_intensity_x = 0.02
+  parallax_intensity_y = 0.02
+  invert_parallax = false
+}
+
+menu_background {
+  instance_identifier = 543f251c-a369-4728-8b7a-ec2fa5c481d1-1797818730504
+  background_type = browser
+  show_background = false
+  url = https://www.curseforge.com/minecraft
+  consume_mouse_clicks = true
+}
+
+customization {
+  action = backgroundoptions
+  keepaspectratio = false
+}
+
+scroll_list_customization {
+  preserve_scroll_list_header_footer_aspect_ratio = true
+  render_scroll_list_header_shadow = true
+  render_scroll_list_footer_shadow = true
+  show_scroll_list_header_footer_preview_in_editor = false
+  repeat_scroll_list_header_texture = false
+  repeat_scroll_list_footer_texture = false
+  show_screen_background_overlay_on_custom_background = false
+  apply_vanilla_background_blur = false
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:bone_meal"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "천연 비료",
+    "subtitle": "재료 수급",
+    "description": [
+      "뼛가루 35개 모으기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          297,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "bonemeal": {
+      "type": "theseus:item",
+      "title": "뼛가루 35개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:bone_meal"
+      },
+      "item": "minecraft:bone_meal",
+      "amount": 35,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "copper_coin": {
+      "type": "theseus:item",
+      "title": "구리 동전",
+      "item": {
+        "id": "coinsje:copper_coin",
+        "count": 5
+      }
+    }
+  },
+  "dependencies": [
+    "nature_seeds"
+  ]
+}

@@ -1,0 +1,8 @@
+minecraft:music/game/nether/nether_wastes/rubedo
+minecraft:music/menu/mutation
+minecraft:records/otherside
+minecraft:music/game/eld_unknown
+minecraft:music/game/water/dragon_fish
+minecraft:music/game/nether/ballad_of_the_cats
+minecraft:records/mall
+minecraft:music/game/home

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:spyglass"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "도감을 위한 도구",
+    "subtitle": "제작",
+    "description": [
+      "망원경 1개 제작하기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          351,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "spyglass": {
+      "type": "theseus:item",
+      "title": "망원경 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:spyglass"
+      },
+      "item": "minecraft:spyglass",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "get_amethyst"
+  ]
+}

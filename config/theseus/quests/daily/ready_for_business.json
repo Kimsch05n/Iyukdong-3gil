@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "farmersdelight:rice_roll_medley_block"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/hexagons.png",
+    "title": "영업 준비",
+    "subtitle": "제작",
+    "description": [
+      "프라이팬, 냄비 만들기"
+    ],
+    "groups": {
+      "이육동 일상": {
+        "position": [
+          459,
+          -54
+        ]
+      }
+    },
+    "icon_size": 16
+  },
+  "tasks": {
+    "skillet": {
+      "type": "theseus:item",
+      "title": "프라이팬",
+      "icon": {
+        "type": "theseus:item",
+        "item": "farmersdelight:skillet"
+      },
+      "item": "farmersdelight:skillet",
+      "amount": 1,
+      "collection": "automatic"
+    },
+    "pot": {
+      "type": "theseus:item",
+      "title": "냄비",
+      "icon": {
+        "type": "theseus:item",
+        "item": "farmersdelight:cooking_pot"
+      },
+      "item": "farmersdelight:cooking_pot",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 3
+      }
+    }
+  },
+  "dependencies": [
+    "for_abundance"
+  ]
+}

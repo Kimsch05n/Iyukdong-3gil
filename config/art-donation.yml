@@ -1,0 +1,34 @@
+치지직:
+  나:
+    식별자: 241326d7becf4d0cf2644be92a74bce2
+    마크닉네임: artneem
+숲:
+  홍도유:
+    식별자: anfnanfn
+    마크닉네임: artneem
+
+랜덤 보상: false
+후원 보상:
+  100:
+    - give ARTNEEM minecraft:gold_nugget 1
+    - title @a times 5 60 10
+    - title ARTNEEM title {"text":"[작은 도네이션으로 쿠키]"}
+    - title ARTNEEM subtitle {"text":"%name%님이 선물!}
+    - say %name%님이 작은 선물 1개!
+    - playsound minecraft:entity.experience_orb.pickup player @a ~ ~ ~ 80
+  1000:
+    - give ARTNEEM minecraft:gold_nugget 1
+    - title @a times 5 60 10
+    - title ARTNEEM title {"text":"[도네이션으로 초코 쿠키]"}
+    - title ARTNEEM subtitle {"text":"%name%님이 선물!"}
+    - say %name%님이 선물 10개!
+    - playsound minecraft:block.bell.use player @a ~ ~ ~ 90
+  3300:
+    - give ARTNEEM minecraft:gold_nugget 1
+    - title @a times 5 60 10
+    - title ARTNEEM title {"text":"[큰 도네이션으로 쿠키 세트]"}
+    - title ARTNEEM subtitle {"text":"%name%님이 선물!"}
+    - say %name%님이 큰 선물 33개!
+    - playsound minecraft:block.bell.use player @a ~ ~ ~ 90
+숲풍선갯수로출력: false
+디버그: false

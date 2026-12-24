@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 3,
+  "maxEditorHistory": 100,
+  "defaultMinimapMode": "UNDOCKED",
+  "disableMinimap": false,
+  "minimapX": 1.0,
+  "minimapY": 0.0,
+  "showGrid": true,
+  "snapToGrid": true,
+  "trackerAnchor": "TOP_LEFT",
+  "tutorialAutoShow": true,
+  "tutorialSeen": true,
+  "trackerCollapsed": true
+}

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "blockpops:blue_ticket"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "일반 뽑기 토큰 교환",
+    "subtitle": "반복 가능 · 다이아몬드 동전 1개",
+    "description": [
+      "다이아몬드 동전 1개를 제출하고 가챠 머신 일반 뽑기 토큰(Blue Ticket) 1개로 교환합니다.",
+      "받은 토큰을 아케이드 인형뽑기 또는 가챠 머신에 우클릭해 사용해 보세요."
+    ],
+    "groups": {
+      "이육동 가챠": {
+        "position": [
+          -54,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "pay_diamond": {
+      "type": "theseus:item",
+      "title": "다이아몬드 동전 제출",
+      "icon": {
+        "type": "theseus:item",
+        "item": "coinsje:diamond_coin"
+      },
+      "item": "coinsje:diamond_coin",
+      "amount": 1,
+      "collection": "consume"
+    }
+  },
+  "rewards": {
+    "blue_ticket": {
+      "type": "theseus:item",
+      "title": "일반 뽑기 토큰",
+      "item": {
+        "id": "blockpops:blue_ticket",
+        "count": 1
+      }
+    }
+  },
+  "settings": {
+    "repeatable": true
+  }
+}

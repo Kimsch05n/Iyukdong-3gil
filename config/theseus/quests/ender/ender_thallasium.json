@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "betterend:thallasium_ingot"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "해루석 제련",
+    "subtitle": "재료 수급",
+    "description": [
+      "더 짙은 엔더 광물인 해루석 주괴 8개 모으기"
+    ],
+    "groups": {
+      "더 짙은 엔더": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "thallasium": {
+      "type": "theseus:item",
+      "title": "해루석 주괴 8개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "betterend:thallasium_ingot"
+      },
+      "item": "betterend:thallasium_ingot",
+      "amount": 8,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "gold_coin": {
+      "type": "theseus:item",
+      "title": "금 동전",
+      "item": {
+        "id": "coinsje:gold_coin",
+        "count": 1
+      }
+    }
+  },
+  "dependencies": [
+    "ender_shulker"
+  ]
+}

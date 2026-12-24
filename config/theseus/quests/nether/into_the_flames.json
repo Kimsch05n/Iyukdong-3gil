@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:obsidian"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/circles.png",
+    "title": "불타는 곳으로",
+    "subtitle": "이동",
+    "description": [
+      "네더 월드 입장"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "enter_nether": {
+      "type": "theseus:changed_dimension",
+      "title": "네더 차원 이동",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:obsidian"
+      },
+      "from": "minecraft:overworld",
+      "to": "minecraft:the_nether"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 1
+      }
+    }
+  }
+}

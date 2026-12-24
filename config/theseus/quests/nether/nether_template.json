@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "type": "theseus:item",
+      "item": "minecraft:netherite_upgrade_smithing_template"
+    },
+    "icon_background": "theseus:textures/gui/quest_backgrounds/rounded_squares.png",
+    "title": "형판 획득",
+    "subtitle": "재료 수급",
+    "description": [
+      "보루 잔해에서 네더라이트 강화 대장장이 형판 1개 획득하기"
+    ],
+    "groups": {
+      "더 깊은 네더": {
+        "position": [
+          216,
+          -54
+        ]
+      }
+    }
+  },
+  "tasks": {
+    "template": {
+      "type": "theseus:item",
+      "title": "네더라이트 강화 형판 1개",
+      "icon": {
+        "type": "theseus:item",
+        "item": "minecraft:netherite_upgrade_smithing_template"
+      },
+      "item": "minecraft:netherite_upgrade_smithing_template",
+      "amount": 1,
+      "collection": "automatic"
+    }
+  },
+  "rewards": {
+    "iron_coin": {
+      "type": "theseus:item",
+      "title": "철 동전",
+      "item": {
+        "id": "coinsje:iron_coin",
+        "count": 3
+      }
+    }
+  },
+  "dependencies": [
+    "nether_blaze"
+  ]
+}
