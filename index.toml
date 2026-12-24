@@ -1636,7 +1636,7 @@ hash = "e7db7914504cd0883251748056c76869f6bc7fedf872f6ecee556880085745f2"
 
 [[files]]
 file = "mods/Floodgate-Fabric-2.2.7-b69.pw.toml"
-hash = "8f2df04d5d7caa0af5ef817bd9b0aa7614dc9aa5c120805728931ebbc7807bc3"
+hash = "0673db3ecd0d63d465295bde93d1b5c938ea563cf1942daf4908802874b21b58"
 metafile = true
 
 [[files]]
@@ -1706,7 +1706,7 @@ hash = "95470a1e9839c8fcb64359debb6f1f60da86c347a615d3237ef81856eaa0e14c"
 
 [[files]]
 file = "mods/baguettelib-26.3-Fabric-2.0.8.pw.toml"
-hash = "44a89f06d6e93e28c107d59c5c7f12d7215ca683eb3b767bc218e5485d98b6a3"
+hash = "ab29e217ad18a1d51d58898ed8c8a915097c4a411dd19c58d11c0214b008dc1f"
 metafile = true
 
 [[files]]
@@ -2107,7 +2107,7 @@ metafile = true
 
 [[files]]
 file = "mods/structure_pool_api-fabric-1.3.0+26.3.pw.toml"
-hash = "f9490dcb132da23ac054c10daa8f644153075511890485c7d34e3945f4012ea2"
+hash = "7323d30598747e1fc777ef7749942453924b1a20f7d83f8a1cfb920194c6b15d"
 metafile = true
 
 [[files]]
