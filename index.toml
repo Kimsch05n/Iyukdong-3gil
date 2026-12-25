@@ -2189,6 +2189,11 @@ file = "mods/zoomify-2.17.0+mc26.3-universal.jar"
 hash = "e3a9e9c6ca7ef189b731a0a350d977d3e3d706955b0a3fe0a6de970953da138d"
 
 [[files]]
+file = "options.txt"
+hash = "8958b4b21c2d5e8a76f25f5e8b7130a81eb06a9cf93621c25c810e3fb2f4a939"
+preserve = true
+
+[[files]]
 file = "resourcepacks/-.zip"
 hash = "7c9cad72b024736d7caea0983a856357669aa145de82eb92704666cff137b707"
 

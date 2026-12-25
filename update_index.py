@@ -10,6 +10,7 @@ EXCLUDED_ROOT_FILES = {
 EXCLUDED_DIRS = {".git", "__pycache__"}
 
 PRESERVE_EXACT = {
+    "options.txt",
     "config/iris.properties",
     "config/sodium-options.json",
     "config/voicechat/voicechat-client.properties",
