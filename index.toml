@@ -2215,6 +2215,11 @@ file = "resourcepacks/ji-afk-cinematic-local.zip"
 hash = "d1132ba3e6e117ee829e40ae7a2c97c73585d48b8f8e8181945c8273c1a9a731"
 
 [[files]]
+file = "servers.dat"
+hash = "3bf3c33e40faf4b54e76393d3070e0d9064a66c2a25d6cf973c451814c88ff97"
+preserve = true
+
+[[files]]
 file = "shaderpacks/ComplementaryUnbound_r5.10-metal-stars.zip"
 hash = "9479f074c25b3ebbc560c423ed12fd32361e4f1c5e00111a6e166fbbe4aad6e8"
 
