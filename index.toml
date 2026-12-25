@@ -1596,6 +1596,11 @@ file = "config/zoomify.json"
 hash = "82caee9b1f532332c798ee216c9a9ba5857c35e58afacba44946d9264fc05b36"
 
 [[files]]
+file = "essential/config.toml"
+hash = "5a10f06c4c31bc7915555fcfdb100f8cab856a578d46dc26f26494f4ef68d547"
+preserve = true
+
+[[files]]
 file = "mods/BetterF3-20.0.0-Fabric-26.3.pw.toml"
 hash = "d3c07272ae992b894ee2deb23e68d46f21048e670c664898bac9522da5bdd5ab"
 metafile = true

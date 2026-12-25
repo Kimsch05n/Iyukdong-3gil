@@ -10,6 +10,7 @@ EXCLUDED_ROOT_FILES = {
 EXCLUDED_DIRS = {".git", "__pycache__"}
 
 PRESERVE_EXACT = {
+    "essential/config.toml",
     "servers.dat",
     "options.txt",
     "config/iris.properties",
